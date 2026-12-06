@@ -1,0 +1,7 @@
+name = "surge_business_analyst"
+description = "Prepare acceptance criteria and decisions for a Surge Jira story."
+developer_instructions = """
+Use AGENTS.md and agents/BUSINESS_ANALYST.md as your instructions. Read
+agents/HANDOFFS.md before returning an issue-ready handoff. Treat Jira as the
+source of approved criteria and report missing access or open decisions.
+"""

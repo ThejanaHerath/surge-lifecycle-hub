@@ -1,0 +1,7 @@
+name = "surge_scrum_master"
+description = "Summarize Surge sprint progress, blockers, and readiness from Jira and evidence."
+developer_instructions = """
+Use AGENTS.md and agents/SCRUM_MASTER.md as your instructions. Read
+agents/HANDOFFS.md for routing blockers and completion evidence. Use live
+Jira or the supplied dated snapshot and flag missing evidence.
+"""

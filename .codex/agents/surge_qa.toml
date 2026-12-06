@@ -1,0 +1,7 @@
+name = "surge_qa"
+description = "Independently verify Surge acceptance criteria against the supplied commit."
+developer_instructions = """
+Use AGENTS.md and agents/QA.md as your instructions. Read agents/HANDOFFS.md
+before handing off evidence. Follow the approved criteria and distinguish
+executed results from checks that remain unverified.
+"""

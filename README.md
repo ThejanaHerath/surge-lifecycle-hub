@@ -1,20 +1,23 @@
 # Surge Lifecycle Hub
 
-A working web application for Surge Global Scenario 04 (COMP50074). The hub keeps the core employee record, records lifecycle changes as events, and coordinates access updates across connected platforms.
+Surge Global Scenario 04 (COMP50074) is an event-driven web application for managing employee lifecycle changes. The hub owns the core employee record, records changes as events, and coordinates access updates across connected platforms. See the [project context](docs/PROJECT_CONTEXT.md) for users, product scope, and terminology.
 
-## Sprint 1
+## Start here
 
-- [EDELP-3 — Login](https://t12thejana.atlassian.net/browse/EDELP-3)
-- [EDELP-10 — Register New Hire](https://t12thejana.atlassian.net/browse/EDELP-10)
+1. Open [AGENTS.md](AGENTS.md) for the common instructions and the four role files. Open the [handoff guide](agents/HANDOFFS.md) for what agents send each other and where it goes.
+2. Start with [EDELP-3 — Login](https://t12thejana.atlassian.net/browse/EDELP-3), then [EDELP-10 — Register New Hire](https://t12thejana.atlassian.net/browse/EDELP-10). The first demo target is an HR user signing in and saving exactly one employee and one `EmployeeHired` event.
+3. Read the [requirements](docs/REQUIREMENTS.md) and [current decisions](docs/DECISIONS.md). Confirm approved criteria and live status on the Jira issue before working.
 
-The 11 December 2026 checkpoint is an HR user signing in and registering a hire, with exactly one employee record and one `EmployeeHired` event committed. The [sprint plan](docs/SPRINT_PLAN.md) gives the remaining checkpoints.
+## Run an agent
 
-## Working in this repository
+In Codex, open this repository and ask for a named custom agent. For the first task, try `Use surge_business_analyst to check EDELP-3 and draft the Developer and QA handoff.` The definitions in `.codex/agents/` point to the same role files used by other tools.
 
-- Start with the [project context](docs/PROJECT_CONTEXT.md), [requirements](docs/REQUIREMENTS.md), and [working instructions](AGENTS.md).
-- Record decisions and open questions in the [decision log](docs/DECISIONS.md). See [architecture](docs/ARCHITECTURE.md) for the planned implementation boundaries.
-- Put application code in `src/` and verification code in `tests/`. See the [security requirements](docs/SECURITY_REQUIREMENTS.md) and [test plan](docs/TEST_PLAN.md).
-- Keep stories, tasks, bugs, status, and acceptance evidence in Jira. Link pull requests and tested commits from the corresponding Jira issue.
-- Use the [Developer](agents/DEVELOPER.md), [QA](agents/QA.md), [Business Analyst](agents/BUSINESS_ANALYST.md), and [Scrum Master](agents/SCRUM_MASTER.md) instructions in private pilot sessions.
+In ChatGPT Work or Gemini, point the agent to this repository, [AGENTS.md](AGENTS.md), the relevant role file, and the Jira issue. Supply a dated issue snapshot if the agent lacks Jira access. Keep approved handoffs in Jira and link the PR or tested commit so the next agent can continue in a separate session.
 
-This initial commit establishes the project structure and working documents. Application implementation begins with EDELP-3.
+## Engineering references
+
+- [Sprint plan](docs/SPRINT_PLAN.md) for work order and checkpoints
+- [Architecture](docs/ARCHITECTURE.md) for data and event boundaries
+- [Test plan](docs/TEST_PLAN.md) and [security requirements](docs/SECURITY_REQUIREMENTS.md) for verification and evidence
+
+Application code belongs in `src/` and verification code in `tests/`. The repository currently contains the project and agent setup. App implementation begins with Login.

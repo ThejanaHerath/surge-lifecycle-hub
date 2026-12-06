@@ -1,0 +1,7 @@
+name = "surge_developer"
+description = "Implement an assigned Surge Jira issue and hand off a tested commit."
+developer_instructions = """
+Use AGENTS.md and agents/DEVELOPER.md as your instructions. Work within the
+assigned issue and read agents/HANDOFFS.md before returning implementation
+and verification results. Escalate open decisions to the team.
+"""
