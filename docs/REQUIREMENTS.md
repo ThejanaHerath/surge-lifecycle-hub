@@ -6,12 +6,23 @@ The criteria below summarize the Sprint 1 Jira stories. Use the linked issue for
 
 A hub user signs in and receives access for their assigned role.
 
-1. Valid credentials start a session and open the hub under the assigned role.
-2. Invalid credentials produce a generic error and leave the user signed out.
-3. Protected routes deny signed-out access or redirect to sign-in. The server denies a signed-in non-HR user access to both the hire form and the submission endpoint.
-4. Signing out invalidates the session and protects restricted pages again.
+1. Sign-in requires work email and password. Valid credentials start a session and open `/hub` with the user's assigned role, including after a protected-page redirect.
+2. Missing or malformed inputs show field feedback. An unknown email and an incorrect password show the same generic error and create no session.
+3. Signed-out browser visits to protected pages redirect to `/login`. The server enforces the HR restriction on both the hire form and submission endpoint. Denied submissions create no employee records or events.
+4. Signing out ends the session and returns the user to `/login`. Opening a protected page again requires a fresh sign-in.
 
-Source and open decisions are recorded in [EDELP-3](https://t12thejana.atlassian.net/browse/EDELP-3), [EDELP-11](https://t12thejana.atlassian.net/browse/EDELP-11) for inputs and destinations, and [EDELP-14](https://t12thejana.atlassian.net/browse/EDELP-14) for role access.
+### Sprint 1 route access
+
+| Route or action | Signed out | Signed in as HR | Signed in with another assigned role |
+| --- | --- | --- | --- |
+| `GET /login` | Show sign-in form | Redirect to `/hub` | Redirect to `/hub` |
+| `GET /hub` | Redirect to `/login` | Allow | Allow |
+| `GET /hub/hires/new` | Redirect to `/login` | Allow and show hire navigation | Deny with 403 and hide hire navigation |
+| `POST /api/hires` | Deny with 401 | Allow the request to reach hire validation | Deny with 403 |
+
+Read the assigned role from a trusted server-side identity source. Deny protected access if the user has no recognized role. [EDELP-15](https://t12thejana.atlassian.net/browse/EDELP-15) covers broader role and record permissions.
+
+See [EDELP-3's Jira criteria](https://t12thejana.atlassian.net/browse/EDELP-3), [EDELP-11's sign-in decision](https://t12thejana.atlassian.net/browse/EDELP-11), [EDELP-14's access decision](https://t12thejana.atlassian.net/browse/EDELP-14), and the [BA handoff for Developer and QA](https://t12thejana.atlassian.net/browse/EDELP-3?focusedCommentId=10000).
 
 ## EDELP-10 — Register New Hire
 
