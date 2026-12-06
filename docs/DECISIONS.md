@@ -6,8 +6,8 @@
 | Jira criteria | A valid hire commits an employee and one `EmployeeHired` event together | EDELP-10 |
 | Roadmap | Prove mock routing and duplicate handling before real access changes | EDELP-19, EDELP-38, and EDELP-22 |
 | Roadmap | Evaluate GitHub as the first real connector and document feasibility by 18 Dec | EDELP-47 |
-| Open | Sign-in fields and signed-in or signed-out destinations | BA, [EDELP-11](https://t12thejana.atlassian.net/browse/EDELP-11) |
-| Open | Full role-to-route access rules for Sprint 1 | BA, [EDELP-14](https://t12thejana.atlassian.net/browse/EDELP-14) |
+| Recorded 6 Dec 2026 | Sign in with work email and password. Successful sign-in opens `/hub`. Signed-out visits to protected pages and completed sign-outs go to `/login`. | BA, [EDELP-11](https://t12thejana.atlassian.net/browse/EDELP-11) and [EDELP-3](https://t12thejana.atlassian.net/browse/EDELP-3) |
+| Recorded 6 Dec 2026 | HR and other signed-in roles can open `/hub`. The hire form and submission endpoint are HR-only. See the [Sprint 1 route table](REQUIREMENTS.md#sprint-1-route-access) for redirects and denials. | BA, [EDELP-14](https://t12thejana.atlassian.net/browse/EDELP-14) and [EDELP-3](https://t12thejana.atlassian.net/browse/EDELP-3) |
 | Open | Final validation formats, allowed values, and feedback for hire fields | BA, [EDELP-13](https://t12thejana.atlassian.net/browse/EDELP-13) |
 | Open | Framework, database, authentication provider, local setup, and event field types | Developer and team before implementation |
 | Open | Client demo, handover date, and confirmed team capacity | Scrum Master and team at the 11 Dec review |
