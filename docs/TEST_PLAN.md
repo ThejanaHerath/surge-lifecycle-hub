@@ -4,10 +4,12 @@
 
 | Issue | Scenario | Expected result |
 | --- | --- | --- |
-| EDELP-3 | Active HR user signs in with valid credentials | A session starts with the assigned role |
-| EDELP-3 | Invalid credentials | A generic error is shown and the visitor remains signed out |
-| EDELP-3 | Signed-out user opens a protected route, including after sign-out | The request is redirected or denied and the former session provides no restricted access |
-| EDELP-3 / EDELP-10 | Signed-in non-HR user opens the hire form and submits a hire request | Both are denied by the server and neither record is created |
+| EDELP-3 | Sign in with valid work email and password using synthetic HR and non-HR accounts | Both users reach `/hub` with a session for their assigned role. Opening `/login` while signed in redirects back to `/hub`. |
+| EDELP-3 | Omit a required field or enter a malformed email | The form shows field feedback and creates no session. |
+| EDELP-3 | Sign in with an unknown email or a wrong password | Both attempts show the same generic error and create no session. |
+| EDELP-3 | Open `/hub` or `/hub/hires/new` and submit directly to `POST /api/hires` while signed out | Browser pages redirect to `/login`. The endpoint returns 401 and creates no employee or event records. |
+| EDELP-3 / EDELP-10 | Open the hire form and submit to the hire endpoint as a signed-in non-HR user | The hire navigation is hidden. Both direct requests return 403 and create no employee or event records. |
+| EDELP-3 | Sign out, then reopen a protected page | The session ends, sign-out returns the user to `/login`, and the protected page requires fresh sign-in. |
 | EDELP-10 | HR submits valid hire details | One employee and one linked `EmployeeHired` event exist, with success confirmed after commit |
 | EDELP-10 | Missing or invalid hire fields | Field feedback is shown and no records are created |
 | EDELP-10 | The same work email is submitted again and in concurrent requests | One employee and one event in total |
