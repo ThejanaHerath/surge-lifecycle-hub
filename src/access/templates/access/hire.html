@@ -1,0 +1,14 @@
+{% extends "access/base.html" %}
+{% block title %}Register new hire | Surge Lifecycle Hub{% endblock %}
+{% block content %}
+  <a href="{% url 'hub' %}">Back to hub</a>
+  <h1>Register new hire</h1>
+  {% if registration_pending %}
+    <p role="status">Hire registration is not available yet.</p>
+  {% endif %}
+  <form class="fields" method="post" action="{% url 'submit_hire' %}">
+    {% csrf_token %}
+    {{ form.as_div }}
+    <button type="submit">Submit hire details</button>
+  </form>
+{% endblock %}

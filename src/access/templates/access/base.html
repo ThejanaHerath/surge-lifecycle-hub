@@ -1,0 +1,24 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Surge Lifecycle Hub{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'access/main.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <p class="brand">Surge Lifecycle Hub</p>
+    {% if user.is_authenticated %}
+      <form method="post" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button class="quiet" type="submit">Sign out</button>
+      </form>
+    {% endif %}
+  </header>
+  <main class="panel">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
