@@ -1,6 +1,6 @@
 # Working on Surge Lifecycle Hub
 
-This repository is the product and engineering reference for Surge Global Scenario 04. The [project context](docs/PROJECT_CONTEXT.md) explains what the team is building. The [handoff guide](agents/HANDOFFS.md) gives the workflow and message format for all four agent roles.
+This repository is the product and engineering reference for Surge Global Scenario 04. Read the [project context](docs/PROJECT_CONTEXT.md), [scenario brief and proposal scope](docs/SCENARIO_04.md), and [user roles, personas, and interface map](docs/USERS_AND_INTERFACES.md) for shared product context. The [handoff guide](agents/HANDOFFS.md) gives the workflow and message format for all four agent roles.
 
 ## Start a task
 

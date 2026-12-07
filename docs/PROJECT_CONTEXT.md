@@ -6,14 +6,7 @@ The hub keeps the core employee record. An approved lifecycle change is saved wi
 
 ## Users and responsibilities
 
-| User | Job in the hub |
-| --- | --- |
-| HR | Register hires and record role, team, manager, leave, and exit changes |
-| IT and platform admins | Configure connector rules, inspect outcomes, retry failures, and replay selected events |
-| Security and audit | Trace which access changed, when, and why |
-| Managers | View their team's managed platform access |
-| Employees | View their own record and assigned platform accounts |
-| Payroll admins | Maintain pay inputs, finalize a monthly run, and view payslips and history |
+The hub serves HR, IT and platform administrators, security and audit, managers, employees, and payroll administrators. See [user roles, personas, and proposed interfaces](USERS_AND_INTERFACES.md) for their workflows, record boundaries, and Sprint 1 screen states.
 
 ## What the demonstration needs to show
 
@@ -21,4 +14,4 @@ Sprint 1 demonstrates sign-in, HR-only hire registration, and an atomic employee
 
 ## Where to look for decisions
 
-The scope is based on the Surge Project Scenarios brief (Scenario 04, p. 5), the team proposal, and the revised sprint roadmap. Jira holds current scope, criteria, assignments, and progress. This repository holds the implementation context, [technical decisions](DECISIONS.md), role instructions, and GitHub review evidence. The application connectors above are part of the product. GitHub and Jira are also the channels the project team uses to build it.
+The [scenario brief and proposal scope](SCENARIO_04.md) describe the product and link to the original Scenario 04 page. The [sprint plan](SPRINT_PLAN.md) sequences the work. Jira holds current scope, criteria, assignments, and progress. This repository holds the implementation context, [technical decisions](DECISIONS.md), role instructions, and GitHub review evidence. The application connectors above are part of the product. GitHub and Jira are also the channels the project team uses to build it.

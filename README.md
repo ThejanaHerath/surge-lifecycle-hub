@@ -5,8 +5,9 @@ Surge Global Scenario 04 (COMP50074) is an event-driven web application for mana
 ## Start here
 
 1. Open [AGENTS.md](AGENTS.md) for the common instructions and the four role files. Open the [handoff guide](agents/HANDOFFS.md) for what agents send each other and where it goes.
-2. Start with [EDELP-3 — Login](https://t12thejana.atlassian.net/browse/EDELP-3), then [EDELP-10 — Register New Hire](https://t12thejana.atlassian.net/browse/EDELP-10). The first demo target is an HR user signing in and saving exactly one employee and one `EmployeeHired` event.
-3. Read the [requirements](docs/REQUIREMENTS.md) and [current decisions](docs/DECISIONS.md). Confirm approved criteria and live status on the Jira issue before working.
+2. Read the [scenario brief and proposal scope](docs/SCENARIO_04.md) and the [six user roles, personas, and proposed interfaces](docs/USERS_AND_INTERFACES.md).
+3. Start with [EDELP-3 — Login](https://t12thejana.atlassian.net/browse/EDELP-3), then [EDELP-10 — Register New Hire](https://t12thejana.atlassian.net/browse/EDELP-10). The first demo target is an HR user signing in and saving exactly one employee and one `EmployeeHired` event.
+4. Read the [requirements](docs/REQUIREMENTS.md) and [current decisions](docs/DECISIONS.md). Confirm approved criteria and live status on the Jira issue before working.
 
 ## Run an agent
 
